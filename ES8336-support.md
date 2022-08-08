@@ -3,8 +3,6 @@ before filing any issues related to ES8336, please see the documentation in http
 You also want to enable dynamic debug as suggested in https://thesofproject.github.io/latest/getting_started/intel_debug/suggestions.html#enable-dynamic-debug. The recommended configuration is to copy this file 
 [sof-dyndbg.conf.txt](https://github.com/thesofproject/linux/files/9280442/sof-dyndbg.conf.txt)
 
-The recommended setup is (from 
-
 Here is a summary (so far) of all components for this Linux Kernel tested for sof-essx8336 (from https://github.com/thesofproject/linux/issues/3336#issuecomment-1207200602)
 
 Linux Kernel 5.19.0 + [9 Applied Commits] + New Topology files:
