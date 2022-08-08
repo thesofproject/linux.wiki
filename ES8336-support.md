@@ -5,13 +5,14 @@ You also want to enable dynamic debug as suggested in https://thesofproject.gith
 
 Here is a summary (so far) of all components for this Linux Kernel tested for sof-essx8336 (from https://github.com/thesofproject/linux/issues/3336#issuecomment-1207200602)
 
-Linux Kernel 5.19.0 + [9 Applied Commits] + New Topology files:
-1) Linux Kernel 5.19.0 [commit 3d7cb6b] from "Linux Kernel Source Tree" [kernel/git/torvalds/linux.git]
+Linux Kernel 5.19.0 + [10 Applied Commits] + New Topology files:
+0) Linux Kernel 5.19.0 [commit 3d7cb6b] from "Linux Kernel Source Tree" [kernel/git/torvalds/linux.git]
 
-Plus: 5 commits applied from "Linux-Next Integration Testing Tree" [kernel/git/next/linux-next.git]
+Plus: 6 commits applied from "Linux-Next Integration Testing Tree" [kernel/git/next/linux-next.git]
 
-2)  5e60f1c ASoC: Intel: sof_es8336: Fix GPIO quirks set via module option
-3)  751e770 ASoC: Intel: sof_es8336: ignore GpioInt when looking for speaker/headset GPIO lines
+1)  5e60f1c ASoC: Intel: sof_es8336: Fix GPIO quirks set via module option
+2)  751e770 ASoC: Intel: sof_es8336: ignore GpioInt when looking for speaker/headset GPIO lines
+3)  2ec8b08 ASoC: Intel: soc-acpi: Add entry for sof_es8336 in ADL match
 4)  86b1959 ASoC: Intel: sof_es8336: add support for HDMI_In capture
 5)  fae93e3 ASoC: Intel: sof_es8336: reset the num_links during probe
 6)  2491366 ASoC: Intel: sof_es8336: remove hard-coded SSP selection
