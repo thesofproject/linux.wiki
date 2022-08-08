@@ -23,6 +23,8 @@ Plus: 4 commits applied from Pull Request (PR) #3798:
 9)  502a706 ALSA: hda: intel-nhlt: add intel_nhlt_ssp_mclk_mask() 
 10) 013290a ASoC: SOF: Intel: hda: override mclk_id after parsing NHLT SSP blob
 
+The branch https://github.com/thesofproject/linux/tree/es8336-v5.19 provides a shortcut to all these commits.
+
 Plus: New topology files added in /lib/firmware/intel/sof-tplg (link below)
 
 [es8336_topologies_main.tar.gz](https://github.com/thesofproject/linux/files/9280208/es8336_topologies_main.tar.gz)
