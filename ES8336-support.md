@@ -26,6 +26,12 @@ Plus: 4 commits applied from Pull Request (PR) #3798:
 
 The branch https://github.com/thesofproject/linux/tree/es8336-v5.19 provides a shortcut to all these commits.
 
+The kernel configuration needs to include these two options
+````
+CONFIG_SND_SOC_INTEL_SOF_ES8336_MACH=m
+CONFIG_SND_SOC_ES8316=m
+````
+
 Plus: New topology files added in /lib/firmware/intel/sof-tplg (link below)
 
 [es8336_topologies_main.tar.gz](https://github.com/thesofproject/linux/files/9280208/es8336_topologies_main.tar.gz)
