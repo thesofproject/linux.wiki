@@ -24,6 +24,8 @@ Plus: 4 commits applied from Pull Request (PR) #3798:
 9)  502a706 ALSA: hda: intel-nhlt: add intel_nhlt_ssp_mclk_mask() 
 10) 013290a ASoC: SOF: Intel: hda: override mclk_id after parsing NHLT SSP blob
 
+In addition you need the patch ASoC: codecs: add suspend and resume for ES8316
+
 The branch https://github.com/thesofproject/linux/tree/es8336-v5.19 provides a shortcut to all these commits.
 
 The kernel configuration needs to include these two options
