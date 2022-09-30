@@ -26,6 +26,11 @@ Plus: 4 commits applied from Pull Request (PR) #3798:
 
 In addition you need the patch ASoC: codecs: add suspend and resume for ES8316
 
+For ES8326 these two patches are needed
+5c69f11ce85d4 ASoC: codecs: es8326: change es8326_regmap_config to static
+5c439937775d7 ASoC: codecs: add support for ES8326
+
+
 The branch https://github.com/thesofproject/linux/tree/es8336-v5.19 provides a shortcut to all these commits.
 
 The kernel configuration needs to include these two options
