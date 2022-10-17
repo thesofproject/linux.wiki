@@ -4,6 +4,8 @@ before filing any issues related to ES8336, please see the documentation in http
 You also want to enable dynamic debug as suggested in https://thesofproject.github.io/latest/getting_started/intel_debug/suggestions.html#enable-dynamic-debug. The recommended configuration is to copy this file 
 [sof-dyndbg.conf.txt](https://github.com/thesofproject/linux/files/9280442/sof-dyndbg.conf.txt)
 
+For compilation support, see the documentation in https://thesofproject.github.io/latest/getting_started/setup_linux/install_locally.html
+
 # 5.19 support
 The branch https://github.com/thesofproject/linux/tree/es8336-v5.19 provides a shortcut to all the required commits on top of v5.19:
 
