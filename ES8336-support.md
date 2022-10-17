@@ -1,39 +1,42 @@
+# background 
 before filing any issues related to ES8336, please see the documentation in https://thesofproject.github.io/latest/getting_started/intel_debug/suggestions.html#es8336-support
 
 You also want to enable dynamic debug as suggested in https://thesofproject.github.io/latest/getting_started/intel_debug/suggestions.html#enable-dynamic-debug. The recommended configuration is to copy this file 
 [sof-dyndbg.conf.txt](https://github.com/thesofproject/linux/files/9280442/sof-dyndbg.conf.txt)
 
-Here is a summary (so far) of all components for this Linux Kernel tested for sof-essx8336 (from https://github.com/thesofproject/linux/issues/3336#issuecomment-1207200602)
+# 5.19 support
+The branch https://github.com/thesofproject/linux/tree/es8336-v5.19 provides a shortcut to all the required commits on top of v5.19:
 
-Linux Kernel 5.19.0 + [10 Applied Commits] + New Topology files:
-0) Linux Kernel 5.19.0 [commit 3d7cb6b] from "Linux Kernel Source Tree" [kernel/git/torvalds/linux.git]
+````
+4608b85c5c598 ASoC: codecs: es8326: change es8326_regmap_config to static
+d623d9059e514 ASoC: codecs: add support for ES8326
+7e0275410befe ASoC: codecs: add suspend and resume for ES8316
+b70675a5fd62e ASoC: SOF: Intel: hda: override mclk_id after parsing NHLT SSP blob
+4ae3e6c75449f ALSA: hda: intel-nhlt: add intel_nhlt_ssp_mclk_mask()
+e04a593f85b2b ASoC: SOF: add quirk to override topology mclk_id
+a1d1b139831e0 ASoC: Intel: fix sof_es8336 probe
+c61bd5b02fc13 ASoC: Intel: sof_es8336: remove hard-coded SSP selection
+97f45ae36051a ASoC: Intel: sof_es8336: reset the num_links during probe
+b28c6590d3459 ASoC: Intel: sof_es8336: add support for HDMI_In capture
+55a2652ec1a36 ASoC: Intel: soc-acpi: Add entry for sof_es8336 in ADL match table
+34049c693c596 ASoC: Intel: sof_es8336: ignore GpioInt when looking for speaker/headset GPIO lines
+d6678c4b0d413 ASoC: Intel: sof_es8336: Fix GPIO quirks set via module option
+````
 
-Plus: 6 commits applied from "Linux-Next Integration Testing Tree" [kernel/git/next/linux-next.git]
+# 6.0 support
+The branch https://github.com/thesofproject/linux/tree/es8336-v6.0 provides a shortcut to all the required commits on top of v6.0:
 
-1)  5e60f1c ASoC: Intel: sof_es8336: Fix GPIO quirks set via module option
-2)  751e770 ASoC: Intel: sof_es8336: ignore GpioInt when looking for speaker/headset GPIO lines
-3)  2ec8b08 ASoC: Intel: soc-acpi: Add entry for sof_es8336 in ADL match
-4)  86b1959 ASoC: Intel: sof_es8336: add support for HDMI_In capture
-5)  fae93e3 ASoC: Intel: sof_es8336: reset the num_links during probe
-6)  2491366 ASoC: Intel: sof_es8336: remove hard-coded SSP selection
-
-Plus: 4 commits applied from Pull Request (PR) #3798:
-
-7)  e667d83 ASoC: Intel: fix sof_es8336 probe 
-8)  718959c ASoC: SOF: add quirk to override topology mclk_id 
-9)  502a706 ALSA: hda: intel-nhlt: add intel_nhlt_ssp_mclk_mask() 
-10) 013290a ASoC: SOF: Intel: hda: override mclk_id after parsing NHLT SSP blob
-
-In addition you need the patch ASoC: codecs: add suspend and resume for ES8316
-
-For ES8326 these two patches are needed
-5c69f11ce85d4 ASoC: codecs: es8326: change es8326_regmap_config to static
-5c439937775d7 ASoC: codecs: add support for ES8326
-
-
-The branch https://github.com/thesofproject/linux/tree/es8336-v5.19 provides a shortcut to all these commits.
+````
+c7c4f34586b13 ASoC: codecs: es8326: change es8326_regmap_config to static
+0d9adabcaacee ASoC: codecs: add support for ES8326
+0ca38023a073c ASoC: codecs: add suspend and resume for ES8316
+ceb00f262a634 ASoC: SOF: Intel: hda: override mclk_id after parsing NHLT SSP blob
+9d2c850b55b1e ALSA: hda: intel-nhlt: add intel_nhlt_ssp_mclk_mask()
+0a7c25120f907 ASoC: SOF: add quirk to override topology mclk_id
+````
 
 The kernel configuration needs to include these two options
+
 ````
 CONFIG_SND_SOC_INTEL_SOF_ES8336_MACH=m
 CONFIG_SND_SOC_ES8316=m
