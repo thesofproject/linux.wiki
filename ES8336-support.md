@@ -2,7 +2,7 @@
 before filing any issues related to ES8336, please see the documentation in https://thesofproject.github.io/latest/getting_started/intel_debug/suggestions.html#es8336-support
 
 You also want to enable dynamic debug as suggested in https://thesofproject.github.io/latest/getting_started/intel_debug/suggestions.html#enable-dynamic-debug. The recommended configuration is to copy this file 
-[sof-dyndbg.conf.txt](https://github.com/thesofproject/linux/files/9280442/sof-dyndbg.conf.txt)
+[sof-dyndbg.conf.txt](https://github.com/thesofproject/linux/files/9280442/sof-dyndbg.conf.txt) as /etc/modprobe.d/sof-dyndbg.conf
 
 For compilation support, see the documentation in https://thesofproject.github.io/latest/getting_started/setup_linux/install_locally.html
 
